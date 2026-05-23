@@ -1,0 +1,260 @@
+[
+  {
+    "candidate": "Dipanshu",
+    "company": "TCS",
+    "role": "Software Engineer",
+    "questions": [
+      {
+        "type": "HR",
+        "question": "Tell me about yourself and why you want to join TCS.",
+        "competency": "Communication and culture fit"
+      },
+      {
+        "type": "HR",
+        "question": "Describe a time you handled pressure or a tight deadline.",
+        "competency": "Communication and culture fit"
+      },
+      {
+        "type": "Technical",
+        "question": "Explain a recent project where you used DSA, OOP, System Design, Databases.",
+        "competency": "Software Engineer technical depth"
+      },
+      {
+        "type": "Technical",
+        "question": "How would you debug a production issue for a Software Engineer workflow?",
+        "competency": "Software Engineer technical depth"
+      },
+      {
+        "type": "Follow-up",
+        "question": "What tradeoff did you make in that solution, and what would you improve?",
+        "competency": "Depth, reflection, and ownership"
+      },
+      {
+        "type": "HR",
+        "question": "Why should we select you over another candidate with similar skills?",
+        "competency": "Communication and culture fit"
+      }
+    ],
+    "answers": [
+      "just for experience ",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "transcript": "just for experience",
+    "speech": {
+      "word_count": 3,
+      "wpm": 0.2,
+      "filler_words": [],
+      "filler_count": 0,
+      "communication": 48.0,
+      "pace_label": "Too slow"
+    },
+    "behavior_samples": [],
+    "behavior_summary": {
+      "eye_contact": 50,
+      "head_centering": 50,
+      "posture": 50,
+      "emotion_confidence": 55
+    },
+    "scores": {
+      "Confidence": 55.6,
+      "Communication": 48.0,
+      "Professionalism": 50.7,
+      "Posture": 50.0,
+      "Overall": 51.3
+    },
+    "feedback": {
+      "strengths": [
+        "You completed the interview flow and gave analyzable responses."
+      ],
+      "weaknesses": [
+        "Your answer delivery needs tighter pacing and clearer sentence structure.",
+        "Camera-facing confidence can improve through more consistent eye contact and steadier framing.",
+        "Posture consistency was below ideal; sit upright and keep shoulders level."
+      ],
+      "suggestions": [
+        "Use the STAR method for HR answers and add measurable outcomes to technical examples.",
+        "Prepare two TCS-specific examples that connect your experience to the Software Engineer role.",
+        "For technical questions, state assumptions, explain tradeoffs, and end with complexity or impact.",
+        "Record one practice answer daily and track filler count, eye contact, and answer length."
+      ]
+    },
+    "created_at": "2026-05-22T11:23:35.620889",
+    "id": "iq-20260522112335"
+  },
+  {
+    "candidate": "Dipanshu",
+    "company": "Infosys",
+    "role": "Software Engineer",
+    "questions": [
+      {
+        "type": "HR",
+        "question": "Tell me about yourself and why you want to join Infosys.",
+        "competency": "Communication and culture fit"
+      },
+      {
+        "type": "HR",
+        "question": "Describe a time you handled pressure or a tight deadline.",
+        "competency": "Communication and culture fit"
+      },
+      {
+        "type": "Technical",
+        "question": "Explain a recent project where you used DSA, OOP, System Design, Databases.",
+        "competency": "Software Engineer technical depth"
+      },
+      {
+        "type": "Technical",
+        "question": "How would you debug a production issue for a Software Engineer workflow?",
+        "competency": "Software Engineer technical depth"
+      },
+      {
+        "type": "Follow-up",
+        "question": "What tradeoff did you make in that solution, and what would you improve?",
+        "competency": "Depth, reflection, and ownership"
+      },
+      {
+        "type": "HR",
+        "question": "Why should we select you over another candidate with similar skills?",
+        "competency": "Communication and culture fit"
+      }
+    ],
+    "answers": [
+      "because i feel its a big company",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "transcript": "because i feel its a big company",
+    "speech": {
+      "word_count": 7,
+      "wpm": 0.6,
+      "filler_words": [],
+      "filler_count": 0,
+      "communication": 48.0,
+      "pace_label": "Too slow"
+    },
+    "behavior_samples": [],
+    "behavior_summary": {
+      "eye_contact": 50,
+      "head_centering": 50,
+      "posture": 50,
+      "emotion_confidence": 55
+    },
+    "scores": {
+      "Confidence": 55.6,
+      "Communication": 48.0,
+      "Professionalism": 50.7,
+      "Posture": 50.0,
+      "Overall": 51.3
+    },
+    "feedback": {
+      "strengths": [
+        "You completed the interview flow and gave analyzable responses."
+      ],
+      "weaknesses": [
+        "Your answer delivery needs tighter pacing and clearer sentence structure.",
+        "Camera-facing confidence can improve through more consistent eye contact and steadier framing.",
+        "Posture consistency was below ideal; sit upright and keep shoulders level."
+      ],
+      "suggestions": [
+        "Use the STAR method for HR answers and add measurable outcomes to technical examples.",
+        "Prepare two Infosys-specific examples that connect your experience to the Software Engineer role.",
+        "For technical questions, state assumptions, explain tradeoffs, and end with complexity or impact.",
+        "Record one practice answer daily and track filler count, eye contact, and answer length."
+      ]
+    },
+    "created_at": "2026-05-22T11:28:14.398554",
+    "id": "iq-20260522112814"
+  },
+  {
+    "candidate": "Candidate",
+    "company": "Infosys",
+    "role": "Software Engineer",
+    "questions": [
+      {
+        "type": "HR",
+        "question": "Tell me about yourself and why you want to join Infosys.",
+        "competency": "Communication and culture fit"
+      },
+      {
+        "type": "HR",
+        "question": "Describe a time you handled pressure or a tight deadline.",
+        "competency": "Communication and culture fit"
+      },
+      {
+        "type": "Technical",
+        "question": "Explain a recent project where you used DSA, OOP, System Design, Databases.",
+        "competency": "Software Engineer technical depth"
+      },
+      {
+        "type": "Technical",
+        "question": "How would you debug a production issue for a Software Engineer workflow?",
+        "competency": "Software Engineer technical depth"
+      },
+      {
+        "type": "Follow-up",
+        "question": "What tradeoff did you make in that solution, and what would you improve?",
+        "competency": "Depth, reflection, and ownership"
+      },
+      {
+        "type": "HR",
+        "question": "Why should we select you over another candidate with similar skills?",
+        "competency": "Communication and culture fit"
+      }
+    ],
+    "answers": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "transcript": "No spoken answer transcript was provided.",
+    "speech": {
+      "word_count": 6,
+      "wpm": 0.5,
+      "filler_words": [],
+      "filler_count": 0,
+      "communication": 48.0,
+      "pace_label": "Too slow"
+    },
+    "behavior_samples": [],
+    "behavior_summary": {
+      "eye_contact": 50,
+      "head_centering": 50,
+      "posture": 50,
+      "emotion_confidence": 55
+    },
+    "scores": {
+      "Confidence": 55.6,
+      "Communication": 48.0,
+      "Professionalism": 50.7,
+      "Posture": 50.0,
+      "Overall": 51.3
+    },
+    "feedback": {
+      "strengths": [
+        "You completed the interview flow and gave analyzable responses."
+      ],
+      "weaknesses": [
+        "Your answer delivery needs tighter pacing and clearer sentence structure.",
+        "Camera-facing confidence can improve through more consistent eye contact and steadier framing.",
+        "Posture consistency was below ideal; sit upright and keep shoulders level."
+      ],
+      "suggestions": [
+        "Use the STAR method for HR answers and add measurable outcomes to technical examples.",
+        "Prepare two Infosys-specific examples that connect your experience to the Software Engineer role.",
+        "For technical questions, state assumptions, explain tradeoffs, and end with complexity or impact.",
+        "Record one practice answer daily and track filler count, eye contact, and answer length."
+      ]
+    },
+    "created_at": "2026-05-22T15:47:24.720870",
+    "id": "iq-20260522154724"
+  }
+]

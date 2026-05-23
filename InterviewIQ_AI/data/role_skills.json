@@ -1,0 +1,7 @@
+{
+  "Software Engineer": ["DSA", "OOP", "System Design", "Databases", "APIs"],
+  "Data Analyst": ["SQL", "Statistics", "Dashboards", "Python", "Business Metrics"],
+  "QA Engineer": ["Test Cases", "Automation", "Bug Reports", "Selenium", "API Testing"],
+  "AI Engineer": ["ML Fundamentals", "Model Evaluation", "LLMs", "Vector Search", "MLOps"],
+  "Frontend Developer": ["JavaScript", "React", "CSS", "Accessibility", "Performance"]
+}

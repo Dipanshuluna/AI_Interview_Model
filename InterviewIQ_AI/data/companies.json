@@ -1,0 +1,44 @@
+[
+  {
+    "name": "TCS",
+    "domain": "IT Services",
+    "difficulty": "Beginner",
+    "accent": "Service delivery, fundamentals, client readiness",
+    "roles": ["Software Engineer", "QA Engineer", "Data Analyst", "Frontend Developer"]
+  },
+  {
+    "name": "Deloitte",
+    "domain": "Consulting",
+    "difficulty": "Intermediate",
+    "accent": "Case thinking, communication, business context",
+    "roles": ["Data Analyst", "AI Engineer", "Software Engineer", "QA Engineer"]
+  },
+  {
+    "name": "EY",
+    "domain": "Consulting",
+    "difficulty": "Intermediate",
+    "accent": "Risk awareness, structured answers, stakeholder clarity",
+    "roles": ["Data Analyst", "QA Engineer", "Software Engineer"]
+  },
+  {
+    "name": "Infosys",
+    "domain": "IT Services",
+    "difficulty": "Beginner",
+    "accent": "Training readiness, OOP, databases, aptitude-style clarity",
+    "roles": ["Software Engineer", "QA Engineer", "Frontend Developer"]
+  },
+  {
+    "name": "Amazon",
+    "domain": "Product",
+    "difficulty": "Advanced",
+    "accent": "Leadership principles, scale, ownership, tradeoffs",
+    "roles": ["Software Engineer", "Data Analyst", "AI Engineer", "Frontend Developer"]
+  },
+  {
+    "name": "Google",
+    "domain": "Product",
+    "difficulty": "Advanced",
+    "accent": "Problem solving, algorithms, product intuition, clarity",
+    "roles": ["Software Engineer", "AI Engineer", "Data Analyst", "Frontend Developer"]
+  }
+]
